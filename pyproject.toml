@@ -1,0 +1,14 @@
+[project]
+name = "paper_dataview_site"
+version = "0.1.0"
+description = "MkDocs + Material site with Dataview-style tables"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pyyaml>=6.0",
+    "python-frontmatter>=1.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"

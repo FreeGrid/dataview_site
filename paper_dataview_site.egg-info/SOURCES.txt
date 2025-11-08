@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+paper_dataview_site.egg-info/PKG-INFO
+paper_dataview_site.egg-info/SOURCES.txt
+paper_dataview_site.egg-info/dependency_links.txt
+paper_dataview_site.egg-info/requires.txt
+paper_dataview_site.egg-info/top_level.txt

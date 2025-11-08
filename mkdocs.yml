@@ -1,0 +1,27 @@
+site_name: Paper Dataview Site
+site_description: MkDocs + Material starter with Dataview-inspired tables
+site_dir: site
+nav:
+  - Overview: overview.md
+  - Home: index.md
+  - Literature:
+      # LITERATURE_NAV_START
+      - "Characterization of Large Language Model Development in the Datacenter": Literature/characterization-of-large-language-model-development-in-the-datacenter.md
+      # LITERATURE_NAV_END
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.instant
+    - content.code.copy
+    - content.tooltips
+    - toc.integrate
+markdown_extensions:
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+extra_css:
+  - assets/dataview.css
+extra_javascript:
+  - assets/dataview.js
