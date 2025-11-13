@@ -120,3 +120,5 @@ The vanilla JS runtime (`docs/assets/dataview.js`) replaces each block with a li
 - **Dataview block not rendering**: Confirm `mkdocs.yml` still loads `assets/dataview.css`/`assets/dataview.js` via `extra_css`/`extra_javascript`, and make sure `uv run scripts/build_index.py` was executed after adding notes so `papers.json` is up to date.
 
 That’s it—add papers, re-run the scripts with `uv run …`, and keep writing `dataview` blocks just like you would in Obsidian.
+
+2025/11/13
