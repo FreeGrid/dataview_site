@@ -27,7 +27,7 @@ Because the workflow is deterministic and code-driven, you can treat the repo as
    ```
 4. **Serve or build the MkDocs site**
    ```bash
-   uvx --with mkdocs-material mkdocs serve -a localhost:8001      # live preview at http://127.0.0.1:8000/
+   uv run mkdocs serve -a localhost:8001      # live preview at http://127.0.0.1:8000/
    mkdocs build      # emits static site/ folder
    mkdocs gh-deploy  # optional GitHub Pages deployment
    ```
@@ -53,7 +53,7 @@ Because the workflow is deterministic and code-driven, you can treat the repo as
 
 ### Navigation & MkDocs warnings
 
-- `nav:` is defined as `Overview`, `Home`, then an auto-generated list of every Markdown file in `docs/Literature/`. The list refreshes whenever you run `uv run scripts/build_index.py`, so `uvx --with mkdocs-material mkdocs serve -a localhost:8001`visiting `http://localhost:8000/overview/` (or `:8001`) lands on the Dataview dashboard while the sidebar always reflects the latest notes.
+- `nav:` is defined as `Overview`, `Home`, then an auto-generated list of every Markdown file in `docs/Literature/`. The list refreshes whenever you run `uv run scripts/build_index.py`, so `uv run mkdocs serve -a localhost:8001`visiting `http://localhost:8000/overview/` (or `:8001`) lands on the Dataview dashboard while the sidebar always reflects the latest notes.
 - If MkDocs ever warns about nav entries, rerun `uv run scripts/build_index.py` to regenerate both `docs/assets/papers.json` **and** the Literature nav block.
 
 ## Metadata index
